@@ -1,0 +1,20 @@
+MINISTÉRIO DE LOUVOR - APP ANDROID (WebView)
+
+1. Descompacte o zip numa pasta do PC (de preferência fora do C:, que está cheio; o K: serve).
+2. Abra o Android Studio e escolha Open, selecionando a pasta MinisterioLouvor.
+3. Aguarde a sincronização do Gradle terminar (primeira vez demora, baixa dependências).
+4. Conecte o Galaxy S9 por cabo USB com a depuração USB ativada.
+5. Clique no botão verde Run (triângulo) e escolha o Galaxy S9.
+6. O app abre em tela cheia, a tela não apaga durante o culto e girar o celular não recarrega a página nem para o clique.
+
+ATUALIZAR O REPERTÓRIO
+- Dentro do app, toque em Atualizar, baixe o repertorio.json do Drive e importe o arquivo, como no espaço.
+
+AVISO IMPORTANTE - CLIQUE NO BLUETOOTH
+- Desligue o Dolby Atmos no Galaxy S9 antes de usar o clique no Bluetooth.
+  Foi ele que fez o volume do clique oscilar e sumir no culto de 27/12/2026.
+  Configurações > Sons e vibração > Qualidade e efeitos de som > Dolby Atmos: desligado.
+
+Copyright © 2026 - Adilson e Muse
+
+Salvar avulso: o botão no Player grava o avulso-AAAA-MM-DD.json na pasta Downloads do celular; para carregar de volta, Atualizar -> Importar arquivo e escolher esse JSON. O avulso também fica guardado no aparelho e volta ao reabrir o app.

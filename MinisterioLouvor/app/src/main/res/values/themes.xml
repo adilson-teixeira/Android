@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MinisterioLouvor" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#180508</item>
+        <item name="android:statusBarColor">#180508</item>
+        <item name="android:navigationBarColor">#180508</item>
+    </style>
+</resources>

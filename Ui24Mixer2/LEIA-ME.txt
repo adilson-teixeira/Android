@@ -1,0 +1,32 @@
+MESA Ui24 - APP ANDROID (WebView)
+
+Abre a mesa Soundcraft Ui24 em tela cheia, com a tela sempre acesa,
+sem barra de endereço ocupando espaço. É o software original da mesa,
+carregado de dentro dela; o app só emoldura.
+
+ENDEREÇO
+- Mesa: http://192.168.0.55/mixer.html
+  O IP é o mesmo via roteador ou via hotspot Wi-Fi direto da mesa,
+  então não há botão de alternar: o app abre direto na mesa.
+- Se a mesa não responder (fora do Wi-Fi da igreja, por exemplo),
+  o app avisa na tela e oferece "Tentar de novo".
+
+COMO COMPILAR E INSTALAR
+1. Descompacte o zip numa pasta do PC (de preferência fora do C:,
+   que está cheio; o K: serve, junto do projeto do Ministério).
+2. Abra o Android Studio e escolha Open, selecionando a pasta Ui24Mixer.
+3. Aguarde a sincronização do Gradle terminar.
+4. Conecte o Galaxy S9 (ou o tablet) por cabo USB com a depuração USB ativada.
+5. Clique no botão verde Run (triângulo) e escolha o aparelho.
+6. O app "Mesa Ui24" aparece na tela inicial, com ícone de faders.
+   Girar o aparelho não recarrega a página.
+
+APK PARA O TABLET
+- Build > Generate Signed App Bundle / APK, como no app do Ministério,
+  usando a mesma chave. O APK fica em app/release e instala no tablet.
+
+SE O IP DA MESA MUDAR
+- Abra app/src/main/java/com/adilson/ui24mixer/MainActivity.kt,
+  troque o endereço na linha URL_MESA e compile de novo.
+
+Copyright © 2026 - Adilson e Muse
