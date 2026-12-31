@@ -102,8 +102,8 @@ class MainActivity : AppCompatActivity() {
             ) {
                 if (request.isForMainFrame) {
                     erroTexto.text =
-                        "Não consegui falar com a mesa em 192.168.0.55.\n" +
-                            "Confira se o celular está no Wi-Fi da igreja " +
+                        "Não consegui acessar a mesa em 192.168.0.55.\n" +
+                            "Confira se o seu dispositivo está no Wi-Fi da igreja " +
                             "(roteador ou hotspot da mesa) e se a mesa está ligada."
                     erroLayout.visibility = View.VISIBLE
                 }
